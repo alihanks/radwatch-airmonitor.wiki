@@ -8,7 +8,7 @@ This document provides a comprehensive analysis of the code execution flow for t
 
 ## Visual Overview
 
-![Code Execution Flow Chart](https://raw.githubusercontent.com/alihanks/radwatch-airmonitor/blob/master/code_flow_chart.png)
+![Code Execution Flow Chart](https://raw.githubusercontent.com/alihanks/radwatch-airmonitor/master/code_flow_chart.png)
 *Figure 1: Complete code execution flow showing where xylib is used
 
 ---
